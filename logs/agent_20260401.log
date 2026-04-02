@@ -1,0 +1,269 @@
+2026-04-01 17:17:50,384 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\扫地机器人100问.pdf加载失败：`pypdf` package not found, please install it with `pip install pypdf`
+Traceback (most recent call last):
+  File "C:\Users\Rotwlled\PyCharmMiscProject\.venv\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 359, in lazy_parse
+    import pypdf
+ModuleNotFoundError: No module named 'pypdf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 80, in load_document
+    document: list[Document] = get_file_documents(path)
+                               ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 63, in get_file_documents
+    return pdf_loader(read_path)
+  File "e:\agent\AgentDemo\utils\file_handler.py", line 38, in pdf_loader
+    return PyPDFLoader(filepath, password).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Rotwlled\PyCharmMiscProject\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "C:\Users\Rotwlled\PyCharmMiscProject\.venv\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "C:\Users\Rotwlled\PyCharmMiscProject\.venv\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 361, in lazy_parse
+    raise ImportError(
+        "`pypdf` package not found, please install it with `pip install pypdf`"
+    )
+ImportError: `pypdf` package not found, please install it with `pip install pypdf`
+2026-04-01 17:17:55,653 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\扫地机器人100问2.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:18:02,262 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\扫拖一体机器人100问.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:18:12,755 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\故障排除.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:18:18,836 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\维护保养.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:18:23,275 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\选购指南.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:19:10,982 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\扫地机器人100问.pdf加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:19:19,777 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\扫地机器人100问2.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:19:28,372 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\扫拖一体机器人100问.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:19:37,892 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\扫地机器人100问.pdf加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:19:43,902 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\扫地机器人100问2.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:19:45,871 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\故障排除.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:19:50,032 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\扫拖一体机器人100问.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:19:54,161 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\维护保养.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:20:03,415 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\选购指南.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:20:04,491 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\故障排除.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:20:11,250 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\维护保养.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:20:19,439 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\选购指南.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:28:02,122 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\扫地机器人100问.pdf加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:28:08,363 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\扫地机器人100问2.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:28:16,245 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\扫拖一体机器人100问.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:28:31,451 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\故障排除.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:28:39,109 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\维护保养.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:28:44,609 - agent - ERROR - vector_store.py:98 - [加载知识库]e:\agent\AgentDemo\data\选购指南.txt加载失败：unsupported operand type(s) for +: 'NoneType' and 'str'
+Traceback (most recent call last):
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 93, in load_document
+    save_md5_hex(md5_hex)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "e:\agent\AgentDemo\rag\vector_store.py", line 58, in save_md5_hex
+    f.write(md5_for_check + "\n")
+            ~~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
+2026-04-01 17:29:22,406 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\扫地机器人100问.pdf处理完毕
+2026-04-01 17:29:30,128 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\扫地机器人100问2.txt处理完毕
+2026-04-01 17:29:35,931 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\扫拖一体机器人100问.txt处理完毕
+2026-04-01 17:29:48,312 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\故障排除.txt处理完毕
+2026-04-01 17:29:53,893 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\维护保养.txt处理完毕
+2026-04-01 17:30:01,515 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\选购指南.txt处理完毕
+2026-04-01 17:41:48,841 - agent - INFO - vector_store.py:76 - 文件e:\agent\AgentDemo\data\扫地机器人100问.pdf的md5 6d726f4604d9e7ebcf59a932ae9e9c00 已存在，跳过处理
+2026-04-01 17:41:48,842 - agent - INFO - vector_store.py:76 - 文件e:\agent\AgentDemo\data\扫地机器人100问2.txt的md5 a29a4ba5a539a2a462def8f91eb98ccc 已存在，跳过处理
+2026-04-01 17:41:48,842 - agent - INFO - vector_store.py:76 - 文件e:\agent\AgentDemo\data\扫拖一体机器人100问.txt的md5 d294281a5769e0a3d1455fbf637ee572 已存在，跳过处理
+2026-04-01 17:41:48,842 - agent - INFO - vector_store.py:76 - 文件e:\agent\AgentDemo\data\故障排除.txt的md5 928c24dbdeeb1c0a109f5620c8bac429 已存在，跳过处理
+2026-04-01 17:41:48,842 - agent - INFO - vector_store.py:76 - 文件e:\agent\AgentDemo\data\维护保养.txt的md5 fc539588792a89ff842cf241cf822de1 已存在，跳过处理
+2026-04-01 17:41:48,843 - agent - INFO - vector_store.py:76 - 文件e:\agent\AgentDemo\data\选购指南.txt的md5 94bd6c0b4283b8524f4e8dfc5b72f8ab 已存在，跳过处理
+2026-04-01 17:42:59,306 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\扫地机器人100问.pdf处理完毕
+2026-04-01 17:43:05,322 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\扫地机器人100问2.txt处理完毕
+2026-04-01 17:43:11,026 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\扫拖一体机器人100问.txt处理完毕
+2026-04-01 17:43:21,576 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\故障排除.txt处理完毕
+2026-04-01 17:43:28,009 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\维护保养.txt处理完毕
+2026-04-01 17:43:34,478 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\选购指南.txt处理完毕
+2026-04-01 17:45:05,163 - agent - INFO - vector_store.py:76 - 文件e:\agent\AgentDemo\data\扫地机器人100问.pdf的md5 6d726f4604d9e7ebcf59a932ae9e9c00 已存在，跳过处理
+2026-04-01 17:45:05,163 - agent - INFO - vector_store.py:76 - 文件e:\agent\AgentDemo\data\扫地机器人100问2.txt的md5 a29a4ba5a539a2a462def8f91eb98ccc 已存在，跳过处理
+2026-04-01 17:45:05,164 - agent - INFO - vector_store.py:76 - 文件e:\agent\AgentDemo\data\扫拖一体机器人100问.txt的md5 d294281a5769e0a3d1455fbf637ee572 已存在，跳过处理
+2026-04-01 17:45:05,164 - agent - INFO - vector_store.py:76 - 文件e:\agent\AgentDemo\data\故障排除.txt的md5 928c24dbdeeb1c0a109f5620c8bac429 已存在，跳过处理
+2026-04-01 17:45:05,164 - agent - INFO - vector_store.py:76 - 文件e:\agent\AgentDemo\data\维护保养.txt的md5 fc539588792a89ff842cf241cf822de1 已存在，跳过处理
+2026-04-01 17:45:05,165 - agent - INFO - vector_store.py:76 - 文件e:\agent\AgentDemo\data\选购指南.txt的md5 94bd6c0b4283b8524f4e8dfc5b72f8ab 已存在，跳过处理
+2026-04-01 17:45:19,121 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\扫地机器人100问.pdf处理完毕
+2026-04-01 17:45:27,463 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\扫地机器人100问2.txt处理完毕
+2026-04-01 17:45:34,132 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\扫拖一体机器人100问.txt处理完毕
+2026-04-01 17:45:46,539 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\故障排除.txt处理完毕
+2026-04-01 17:45:52,223 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\维护保养.txt处理完毕
+2026-04-01 17:45:56,745 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\选购指南.txt处理完毕
+2026-04-01 17:47:26,471 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\扫地机器人100问.pdf处理完毕
+2026-04-01 17:47:33,199 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\扫地机器人100问2.txt处理完毕
+2026-04-01 17:47:45,134 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\扫拖一体机器人100问.txt处理完毕
+2026-04-01 17:47:54,884 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\故障排除.txt处理完毕
+2026-04-01 17:48:06,337 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\维护保养.txt处理完毕
+2026-04-01 17:48:14,383 - agent - INFO - vector_store.py:95 - 文件e:\agent\AgentDemo\data\选购指南.txt处理完毕
